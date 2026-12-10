@@ -48,7 +48,6 @@
     <None Include="Assets\Translations\**\ValheimSkies.json" Exclude="Assets\Translations\English\ValheimSkies.json" />
     <None Include="Resources\valheim_skies" Condition="Exists('Resources\valheim_skies')" />
     <None Include="Resources\valheim_physical_sky" Condition="Exists('Resources\valheim_physical_sky')" />
-    <None Include="Nexus\README.txt" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -70,7 +69,6 @@
     <Content Include="Package\CHANGELOG.md" />
     <Content Include="Package\README.md" />
     <Content Include="UpdateManifest.ps1" Visible="false" />
-    <Content Include="UpdateNexusReadme.ps1" Visible="false" />
   </ItemGroup>
   <ItemGroup>
     <None Include="app.config" Visible="false" />
@@ -107,7 +105,6 @@
 
   <Target Name="UpdateManifestVersion" AfterTargets="DeployToGame" Condition=" '$(Configuration)' == 'Release' And '$(OS)' == 'Windows_NT' ">
     <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(ProjectDir)UpdateManifest.ps1&quot; -ManifestFile &quot;$(ProjectDir)Package\manifest.json&quot; -Version &quot;$(PackageVersion)&quot;" />
-    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(ProjectDir)UpdateNexusReadme.ps1&quot; -ReadmeFile &quot;$(ProjectDir)Package\README.md&quot; -NexusFile &quot;$(ProjectDir)Nexus\README.txt&quot;" />
   </Target>
 
   <Target Name="MakeThunderstorePackage" AfterTargets="UpdateManifestVersion" Condition=" '$(Configuration)' == 'Release' ">
