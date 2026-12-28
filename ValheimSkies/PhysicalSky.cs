@@ -6,8 +6,8 @@ using UnityEngine.Rendering;
 namespace ValheimSkies;
 
 // What ValheimSkies draws on the sky right after the skybox on the main camera (so the game's clouds, sun and fog come
-// after), from the valheim_physical_sky bundle. Each is one full-screen draw shaded only where sky shows; nothing is
-// measured or read back.
+// after), from the valheim_physical_sky bundle. The shaders place each on the sky by direction, with the camera as it is
+// when it draws (it moves after Update), and shade only where sky shows; nothing is measured or read back.
 //  - Physical Sky (section Physical Sky): a simple atmosphere over the game's sky by day, in the Day Sky and Sunset
 //    colours (unity/PhysicalSky/PhysicalSky.shader). It gives way to the game's own sky at night.
 //  - Moon (section Moon): MagicMike's moon picture opposite the sun, where the game draws its own plain white moon
@@ -21,11 +21,8 @@ internal static class PhysicalSky
     private const string Folder = "assets/valheimskies/physicalsky/";
     private const CameraEvent Event = CameraEvent.AfterSkybox;
     private const float WeatherSeconds = 4f;
+    private const int SkyVertices = 30, MoonVertices = 6;   // a box without its bottom, a quad (their shaders place them)
 
-    private static readonly int RayBLId = Shader.PropertyToID("_PSRayBL");
-    private static readonly int RayTLId = Shader.PropertyToID("_PSRayTL");
-    private static readonly int RayTRId = Shader.PropertyToID("_PSRayTR");
-    private static readonly int RayBRId = Shader.PropertyToID("_PSRayBR");
     private static readonly int DayId = Shader.PropertyToID("_PSDay");
     private static readonly int SunsetId = Shader.PropertyToID("_PSSunset");
     private static readonly int SunDirId = Shader.PropertyToID("_PSSunDir");
@@ -35,7 +32,6 @@ internal static class PhysicalSky
     private static readonly int SkyboxSunDirId = Shader.PropertyToID("_SkyboxSunDir");
     private static readonly int GameMoonSizeId = Shader.PropertyToID("_MoonSize");
 
-    private static readonly Vector3[] Corners = new Vector3[4];
     private static readonly CommandBuffer commands = new CommandBuffer { name = "ValheimSkies physical sky and moon" };
     private static AssetBundle bundle;
     private static Material skyMaterial, moonMaterial;
@@ -91,21 +87,15 @@ internal static class PhysicalSky
             drawingMoon = moon;
             if (sky)
             {
-                commands.DrawProcedural(Matrix4x4.identity, skyMaterial, 0, MeshTopology.Triangles, 3);
+                commands.DrawProcedural(Matrix4x4.identity, skyMaterial, 0, MeshTopology.Triangles, SkyVertices);
             }
             if (moon)
             {
-                commands.DrawProcedural(Matrix4x4.identity, moonMaterial, 0, MeshTopology.Triangles, 3);
+                commands.DrawProcedural(Matrix4x4.identity, moonMaterial, 0, MeshTopology.Triangles, MoonVertices);
             }
             camera.AddCommandBuffer(Event, commands);
         }
 
-        Transform view = main.transform;
-        main.CalculateFrustumCorners(new Rect(0f, 0f, 1f, 1f), 1f, Camera.MonoOrStereoscopicEye.Mono, Corners);
-        Shader.SetGlobalVector(RayBLId, view.TransformVector(Corners[0]));
-        Shader.SetGlobalVector(RayTLId, view.TransformVector(Corners[1]));
-        Shader.SetGlobalVector(RayTRId, view.TransformVector(Corners[2]));
-        Shader.SetGlobalVector(RayBRId, view.TransformVector(Corners[3]));
         if (sky)
         {
             skyMaterial.SetColor(DayId, MainConfig.daySky.Value.linear);
@@ -177,6 +167,10 @@ internal static class PhysicalSky
 
     private static void Detach()
     {
+        if (!drawingSky && !drawingMoon)
+        {
+            return;
+        }
         if (camera != null)
         {
             camera.RemoveCommandBuffer(Event, commands);

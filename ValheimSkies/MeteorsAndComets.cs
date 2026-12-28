@@ -16,6 +16,7 @@ internal static class MeteorsAndComets
 {
     private const CameraEvent Event = CameraEvent.AfterSkybox;
     private const float FadeSeconds = 4f;
+    private const float NightStarts = -0.02f;   // the height of the sun (its direction's y) under which they can show
     private const int MaxMeteors = 12;  // (COUNT in Meteors.shader)
 
     private const float ShowerChance = 0.1f;    // how often a meteor brings a few more with it
@@ -59,6 +60,7 @@ internal static class MeteorsAndComets
     private static Camera camera;
     private static bool drawingMeteors, drawingComet;
 
+    private static bool cleared = true; // nothing kept from a night: no meteors, no comet, nothing drawn
     private static float clear = -1f;   // how clear the weather is, eased
     private static Comet comet;
     private static long cometWorld, cometNight = long.MinValue;
@@ -77,14 +79,21 @@ internal static class MeteorsAndComets
             return;
         }
 
-        float dt = Time.deltaTime;
-        float clearNow = player.InInterior() ? 0f : PhysicalSky.Clearness(env.GetCurrentEnvironment());
-        clear = clear < 0f || player.InInterior() ? clearNow : Mathf.Lerp(clear, clearNow, 1f - Mathf.Exp(-dt / FadeSeconds));
-
-        // In as the sun sets, fully once it is about 9 degrees under the horizon
+        // In as the sun sets, fully once it is about 9 degrees under the horizon; nothing to do by day
         Vector4 sun = Shader.GetGlobalVector(SkyboxSunDirId);
         float sunHeight = sun.sqrMagnitude > 1e-6f ? ((Vector3)sun).normalized.y : 1f;
-        float shows = clear * Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(-0.02f, -0.15f, sunHeight));
+        if (sunHeight >= NightStarts)
+        {
+            Clear();
+            return;
+        }
+
+        cleared = false;
+        float dt = Time.deltaTime;
+        bool inside = player.InInterior();
+        float clearNow = inside ? 0f : PhysicalSky.Clearness(env.GetCurrentEnvironment());
+        clear = clear < 0f || inside ? clearNow : Mathf.Lerp(clear, clearNow, 1f - Mathf.Exp(-dt / FadeSeconds));
+        float shows = clear * Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(NightStarts, -0.15f, sunHeight));
 
         bool anyMeteors = TickMeteors(wantMeteors, shows, main, dt);
         bool anyComet = TickComet(wantComet, shows, env, dt);
@@ -108,6 +117,11 @@ internal static class MeteorsAndComets
 
     private static void Clear()
     {
+        if (cleared)
+        {
+            return;
+        }
+        cleared = true;
         Detach();
         clear = -1f;
         cometFade = 0f;
@@ -137,15 +151,15 @@ internal static class MeteorsAndComets
         for (int i = 0; i < MaxMeteors; i++)
         {
             colours[i] = Vector4.zero;
-            if (meteors[i].seconds <= 0f)
+            ref Meteor m = ref meteors[i];
+            if (m.seconds <= 0f)
             {
                 continue;
             }
-            meteors[i].age += dt;
-            Meteor m = meteors[i];
+            m.age += dt;
             if (m.age >= m.seconds)
             {
-                meteors[i].seconds = 0f;
+                m.seconds = 0f;
                 continue;
             }
             if (m.age < 0f)
@@ -155,8 +169,9 @@ internal static class MeteorsAndComets
 
             float life = m.age / m.seconds;
             float travelled = m.age * m.speed;
-            Vector3 head = m.start * Mathf.Cos(travelled) + m.heading * Mathf.Sin(travelled);
-            Vector3 back = m.start * Mathf.Sin(travelled) - m.heading * Mathf.Cos(travelled);
+            float cos = Mathf.Cos(travelled), sin = Mathf.Sin(travelled);
+            Vector3 head = m.start * cos + m.heading * sin;
+            Vector3 back = m.start * sin - m.heading * cos;
             // The tail grows out behind it as it goes and draws in as it burns out
             float dying = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0.6f, 1f, life));
             float tail = Mathf.Min(travelled, m.tail) * (1f - 0.5f * dying);

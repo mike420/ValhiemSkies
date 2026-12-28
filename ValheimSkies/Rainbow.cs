@@ -36,10 +36,12 @@ internal static class Rainbow
     private static Mesh mesh;
     private static Material material;
     private static Vector3[] points;    // the ring on a unit sphere, around +Z
-    private static Color[] hues, colours;
+    private static Color32[] colours;   // the ring's colours, the alpha set for where the horizon and sun are
     private static float[] weights;
+    private static int fadeId;          // the material's colour, whose alpha fades the whole rainbow
+    private static Color fadeColour;
 
-    private static float wetSeconds, waitLeft, shownSeconds, fade, drawnFade = -1f;
+    private static float wetSeconds, waitLeft, shownSeconds, fade, drawnStrength = -1f;
     private static Vector3 antiSun = Vector3.forward, drawnAntiSun;
     private static bool showing;
 
@@ -146,7 +148,7 @@ internal static class Rainbow
         showing = true;
         shownSeconds = 0f;
         fade = 0f;
-        drawnFade = -1f;
+        drawnStrength = -1f;
         root.SetActive(true);
     }
 
@@ -175,8 +177,7 @@ internal static class Rainbow
 
         int rows = Across + 1;
         points = new Vector3[rows * Around];
-        hues = new Color[points.Length];
-        colours = new Color[points.Length];
+        colours = new Color32[points.Length];
         weights = new float[points.Length];
         int[] triangles = new int[Across * Around * 6];
         for (int row = 0; row < rows; row++)
@@ -192,7 +193,7 @@ internal static class Rainbow
                 float around = i / (float)Around * Mathf.PI * 2f;
                 int v = row * Around + i;
                 points[v] = new Vector3(Mathf.Sin(angle) * Mathf.Cos(around), Mathf.Sin(angle) * Mathf.Sin(around), Mathf.Cos(angle));
-                hues[v] = hue;
+                colours[v] = hue;
                 weights[v] = weight;
             }
         }
@@ -210,10 +211,12 @@ internal static class Rainbow
         mesh = new Mesh { name = "ValheimSkies Rainbow", hideFlags = HideFlags.HideAndDontSave };
         mesh.vertices = points;
         mesh.triangles = triangles;
-        mesh.colors = colours;
+        mesh.colors32 = colours;
         mesh.bounds = new Bounds(Vector3.zero, Vector3.one * 100000f);
         mesh.MarkDynamic();
         material = new Material(shader) { name = "ValheimSkies Rainbow", renderQueue = 3100, hideFlags = HideFlags.HideAndDontSave };
+        fadeId = Shader.PropertyToID(material.HasProperty("_Color") ? "_Color" : "_TintColor");
+        fadeColour = material.GetColor(fadeId);
 
         root = new GameObject("ValheimSkies Rainbow");
         Object.DontDestroyOnLoad(root);
@@ -233,26 +236,36 @@ internal static class Rainbow
         return Color.Lerp(Spectrum[i], Spectrum[i + 1], x - i);
     }
 
-    // Turned to face away from the sun; the colours (and the fade toward the horizon) set again only when they change
+    // Turned to face away from the sun. The fade is the material's alone; the colours (with their fade toward the horizon)
+    // are set again only when the sun has moved or the brightness setting has changed
     private static void Draw()
     {
         Quaternion rotation = Quaternion.FromToRotation(Vector3.forward, antiSun);
         root.transform.rotation = rotation;
-        float strength = fade * 0.9f * Mathf.Clamp(MainConfig.rainbowBrightness.Value, 0f, 2f);
-        if (drawnFade >= 0f && Mathf.Abs(strength - drawnFade) < 0.003f && Vector3.Angle(antiSun, drawnAntiSun) < 0.05f)
+        Color tint = fadeColour;
+        tint.a *= fade;
+        material.SetColor(fadeId, tint);
+
+        float strength = 0.9f * Mathf.Clamp(MainConfig.rainbowBrightness.Value, 0f, 2f);
+        if (strength == drawnStrength && Vector3.Angle(antiSun, drawnAntiSun) < 0.05f)
         {
             return;
         }
-        drawnFade = strength;
+        drawnStrength = strength;
         drawnAntiSun = antiSun;
         Vector3 up = Quaternion.Inverse(rotation) * Vector3.up;
         for (int v = 0; v < points.Length; v++)
         {
-            float aboveHorizon = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(0f, 0.16f, Vector3.Dot(up, points[v])));
-            Color colour = hues[v];
-            colour.a = Mathf.Clamp01(weights[v] * aboveHorizon * strength);
-            colours[v] = colour;
+            Vector3 point = points[v];
+            float height = up.x * point.x + up.y * point.y + up.z * point.z;
+            float alpha = 0f;
+            if (height > 0f)
+            {
+                float t = height < 0.16f ? height / 0.16f : 1f;
+                alpha = weights[v] * t * t * (3f - 2f * t) * strength;
+            }
+            colours[v].a = (byte)(alpha < 1f ? alpha * 255f + 0.5f : 255f);
         }
-        mesh.colors = colours;
+        mesh.colors32 = colours;
     }
 }

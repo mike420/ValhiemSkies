@@ -117,6 +117,11 @@ internal static class SkyChanger
             material.SetTexture(TextureProperty, vanillaTexture);
         }
         shown = null;
+        if (bundle != null)
+        {
+            bundle.Unload(true);
+            bundle = null;
+        }
     }
 
     private static void Apply(bool newPick, bool announce)
