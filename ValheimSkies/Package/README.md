@@ -86,10 +86,10 @@ Press **F7** in game to open the settings panel, or edit `BepInEx/config/MagicMi
 | Moon Glow | 0.3 | How much soft glow surrounds the moon (0 to 1). |
 | Rainbows | Off | A rainbow can come out after the rain, opposite the sun, when the sun is low enough (by day, up to 40 degrees up). It stays about three minutes. |
 | Rainbow Brightness | 1 | How strong the rainbow's colours are (0 to 2). |
-| Meteors | Off | Meteors streak across the night sky at random. Not in rain, mist and storms. |
+| Meteors | On | Meteors streak across the night sky at random. Not in rain, mist and storms. |
 | Meteor Frequency | 2 | About how many meteors fall a minute (0 to 30, a full shower). |
 | Meteor Brightness | 1 | How bright the meteors are (0 to 2). |
-| Comets | Off | On some nights a comet hangs in the sky from dusk to dawn. |
+| Comets | On | On some nights a comet hangs in the sky from dusk to dawn. |
 | Comet Chance | 15 | The chance of a comet each night, in percent. At 100 there is one every night. Players with the same number see the same comets. |
 | Comet Brightness | 1 | How bright the comet is (0 to 2). |
 

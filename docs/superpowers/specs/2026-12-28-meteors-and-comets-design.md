@@ -6,14 +6,14 @@ Approved 2026-12-28, with the hanging comet.
 
 ## What it does
 
-A **Meteors and Comets** section. Both toggles are Off by default, like Moon and Rainbows.
+A **Meteors and Comets** section. Both toggles are On by default.
 
 | Setting | Default | Range |
 |---|---|---|
-| Meteors | Off | |
+| Meteors | On | |
 | Meteor Frequency | 2 a minute | 0 to 30 |
 | Meteor Brightness | 1 | 0 to 2 |
-| Comets | Off | |
+| Comets | On | |
 | Comet Chance | 15% of nights | 0 to 100 |
 | Comet Brightness | 1 | 0 to 2 |
 

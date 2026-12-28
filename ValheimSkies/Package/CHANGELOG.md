@@ -10,8 +10,8 @@
     <td>1.1.0</td>
     <td>
     <ul>
-      <li>New <b>Meteors</b> (Off by default): streaks cross the night sky at random, most of them faint, a few bright with a hint of green or orange, and now and then several close together. Meteor Frequency and Meteor Brightness settings.</li>
-      <li>New <b>Comets</b> (Off by default): on some nights a comet with a long tail hangs in the sky from dusk to dawn, drifting slowly. Everyone with the same Comet Chance sees the same one. Comet Chance and Comet Brightness settings.</li>
+      <li>New <b>Meteors</b> (On by default): streaks cross the night sky at random, most of them faint, a few bright with a hint of green or orange, and now and then several close together. Meteor Frequency and Meteor Brightness settings.</li>
+      <li>New <b>Comets</b> (On by default): on some nights a comet with a long tail hangs in the sky from dusk to dawn, drifting slowly. Everyone with the same Comet Chance sees the same one. Comet Chance and Comet Brightness settings.</li>
     </ul>
     </td>
   </tr>
