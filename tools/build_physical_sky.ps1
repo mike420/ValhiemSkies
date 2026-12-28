@@ -8,6 +8,8 @@ $folder = Join-Path $project "Assets\ValheimSkies\PhysicalSky"
 New-Item -ItemType Directory -Force $folder | Out-Null
 Copy-Item -Force (Join-Path $repo "unity\PhysicalSky\PhysicalSky.shader") $folder
 Copy-Item -Force (Join-Path $repo "unity\PhysicalSky\Moon.shader") $folder
+Copy-Item -Force (Join-Path $repo "unity\PhysicalSky\Meteors.shader") $folder
+Copy-Item -Force (Join-Path $repo "unity\PhysicalSky\Comet.shader") $folder
 Copy-Item -Force (Join-Path $repo "unity\PhysicalSky\moon.png") $folder
 Copy-Item -Force (Join-Path $repo "unity\PhysicalSky\PhysicalSkyBundleBuilder.cs") (Join-Path $project "Assets\Editor")
 $log = Join-Path $env:TEMP "valheim_physical_sky_build.log"

@@ -1,9 +1,10 @@
 using System.IO;
+using System.Linq;
 using UnityEditor;
 using UnityEngine;
 
-// Builds the valheim_physical_sky asset bundle for ValheimSkies: the Physical Sky shader, the Moon shader and the
-// moon picture. Menu: Valheim Skies > Build Physical Sky Bundle (or -executeMethod PhysicalSkyBundleBuilder.Build).
+// Builds the valheim_physical_sky asset bundle for ValheimSkies: the Physical Sky, Moon, Meteors and Comet
+// shaders and the moon picture. Menu: Valheim Skies > Build Physical Sky Bundle (or -executeMethod PhysicalSkyBundleBuilder.Build).
 // The sources live in the mod's repository (unity/PhysicalSky) and are copied here by tools/build_physical_sky.ps1.
 public static class PhysicalSkyBundleBuilder
 {
@@ -12,7 +13,7 @@ public static class PhysicalSkyBundleBuilder
     private const string BundleName = "valheim_physical_sky";
     private const string ModResourcesFolder = @"E:\Valheim_Mods\ValheimSkies\ValheimSkies\Resources";
 
-    private static readonly string[] Shaders = { "PhysicalSky.shader", "Moon.shader" };
+    private static readonly string[] Shaders = { "PhysicalSky.shader", "Moon.shader", "Meteors.shader", "Comet.shader" };
     private const string MoonFile = "moon.png";
 
     [MenuItem("Valheim Skies/Build Physical Sky Bundle")]
@@ -56,7 +57,7 @@ public static class PhysicalSkyBundleBuilder
         AssetBundleBuild build = new AssetBundleBuild
         {
             assetBundleName = BundleName,
-            assetNames = new[] { Folder + "/" + Shaders[0], Folder + "/" + Shaders[1], Folder + "/" + MoonFile },
+            assetNames = Shaders.Append(MoonFile).Select(file => Folder + "/" + file).ToArray(),
         };
         BuildPipeline.BuildAssetBundles(OutputFolder, new[] { build }, BuildAssetBundleOptions.ChunkBasedCompression, BuildTarget.StandaloneWindows64);
 

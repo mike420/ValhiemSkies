@@ -70,5 +70,18 @@
   "cfg_valheimskies_rainbow_rainbows": "Arcoíris",
   "cfg_valheimskies_rainbow_rainbows_desc": "Si está activado, puede salir un arcoíris después de la lluvia: cuando ha llovido un rato y para, aparece un arcoíris opuesto al sol si el sol está lo bastante bajo (desde justo encima del horizonte hasta 40 grados, de día), esperando hasta unos minutos a que llegue ahí. Aparece poco a poco, dura unos tres minutos y se desvanece, antes si vuelve la lluvia. Los cambios se ven al instante.",
   "cfg_valheimskies_rainbow_rainbow_brightness": "Intensidad del arcoíris",
-  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Lo intensos que son los colores del arcoíris: 0 invisible, 1 normal, 2 el doble de intensos. Los cambios se ven al instante."
+  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Lo intensos que son los colores del arcoíris: 0 invisible, 1 normal, 2 el doble de intensos. Los cambios se ven al instante.",
+  "cfg_valheimskies_section_meteors_and_comets": "Meteoros y cometas",
+  "cfg_valheimskies_meteors_and_comets_meteors": "Meteoros",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Si está activado, los meteoros cruzan el cielo nocturno al azar. La mayoría son tenues, algunos son brillantes con un toque verde o naranja, y de vez en cuando llegan varios casi seguidos. Las nubes del juego pasan por delante, y no hay ninguno con lluvia, niebla o tormenta. Los cambios se ven al instante.",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Frecuencia de meteoros",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Cuántos meteoros caen por minuto, más o menos, en todo el cielo: 0 ninguno, 2 uno de vez en cuando, 30 una lluvia de meteoros completa.",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Brillo de los meteoros",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness_desc": "Lo brillantes que son los meteoros: 0 invisibles, 1 normal, 2 el doble de brillantes.",
+  "cfg_valheimskies_meteors_and_comets_comets": "Cometas",
+  "cfg_valheimskies_meteors_and_comets_comets_desc": "Si está activado, algunas noches un cometa de larga cola permanece en el cielo, moviéndose despacio. Aparece poco a poco al anochecer y se desvanece al amanecer, y también con lluvia, niebla o tormenta. Los cambios se ven en unos segundos.",
+  "cfg_valheimskies_meteors_and_comets_comet_chance": "Probabilidad de cometa",
+  "cfg_valheimskies_meteors_and_comets_comet_chance_desc": "La probabilidad de que haya un cometa cada noche, en porcentaje: 0 nunca, 100 todas las noches. Los jugadores del mismo mundo con el mismo número aquí ven el mismo cometa las mismas noches.",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness": "Brillo del cometa",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness_desc": "Lo brillante que es el cometa: 0 invisible, 1 normal, 2 el doble de brillante."
 }

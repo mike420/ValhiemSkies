@@ -70,5 +70,18 @@
   "cfg_valheimskies_rainbow_rainbows": "Arcs-en-ciel",
   "cfg_valheimskies_rainbow_rainbows_desc": "Si activé, un arc-en-ciel peut apparaître après la pluie : quand il a plu un moment puis cesse, un arc-en-ciel se montre à l'opposé du soleil si le soleil est assez bas (de juste au-dessus de l'horizon à 40 degrés, le jour), en attendant jusqu'à quelques minutes qu'il y arrive. Il apparaît en fondu, reste environ trois minutes et s'efface, plus tôt si la pluie revient. Les changements sont immédiats.",
   "cfg_valheimskies_rainbow_rainbow_brightness": "Intensité de l'arc-en-ciel",
-  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "L'intensité des couleurs de l'arc-en-ciel : 0 invisible, 1 normal, 2 deux fois plus fort. Les changements sont immédiats."
+  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "L'intensité des couleurs de l'arc-en-ciel : 0 invisible, 1 normal, 2 deux fois plus fort. Les changements sont immédiats.",
+  "cfg_valheimskies_section_meteors_and_comets": "Météores et comètes",
+  "cfg_valheimskies_meteors_and_comets_meteors": "Météores",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Si activé, des météores traversent le ciel nocturne au hasard. La plupart sont faibles, quelques-uns sont brillants avec une touche de vert ou d'orange, et parfois plusieurs se suivent de près. Les nuages du jeu passent devant, et il n'y en a pas sous la pluie, la brume et les tempêtes. Les changements sont immédiats.",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Fréquence des météores",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Le nombre approximatif de météores par minute, dans tout le ciel : 0 aucun, 2 un de temps en temps, 30 une vraie pluie de météores.",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Luminosité des météores",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness_desc": "La luminosité des météores : 0 invisibles, 1 normale, 2 deux fois plus lumineux.",
+  "cfg_valheimskies_meteors_and_comets_comets": "Comètes",
+  "cfg_valheimskies_meteors_and_comets_comets_desc": "Si activé, certaines nuits, une comète à longue queue reste suspendue dans le ciel et dérive lentement. Elle apparaît en fondu au crépuscule et s'efface à l'aube, ainsi que sous la pluie, la brume et les tempêtes. Les changements se voient en quelques secondes.",
+  "cfg_valheimskies_meteors_and_comets_comet_chance": "Probabilité de comète",
+  "cfg_valheimskies_meteors_and_comets_comet_chance_desc": "La probabilité d'une comète chaque nuit, en pourcentage : 0 jamais, 100 toutes les nuits. Les joueurs d'un même monde qui ont le même nombre ici voient la même comète les mêmes nuits.",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness": "Luminosité de la comète",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness_desc": "La luminosité de la comète : 0 invisible, 1 normale, 2 deux fois plus lumineuse."
 }

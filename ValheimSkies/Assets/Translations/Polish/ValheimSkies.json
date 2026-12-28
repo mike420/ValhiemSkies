@@ -70,5 +70,18 @@
   "cfg_valheimskies_rainbow_rainbows": "Tęcze",
   "cfg_valheimskies_rainbow_rainbows_desc": "Gdy wł., po deszczu może pojawić się tęcza: gdy padało przez chwilę i przestaje, naprzeciw słońca pokazuje się tęcza, jeśli słońce jest dość nisko (od tuż nad horyzontem do 40 stopni, w dzień), a gra czeka na to do kilku minut. Tęcza pojawia się stopniowo, trwa około trzech minut i znika, wcześniej, jeśli deszcz wróci. Zmiany widać od razu.",
   "cfg_valheimskies_rainbow_rainbow_brightness": "Jasność tęczy",
-  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Jak mocne są kolory tęczy: 0 niewidoczne, 1 normalne, 2 dwa razy mocniejsze. Zmiany widać od razu."
+  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Jak mocne są kolory tęczy: 0 niewidoczne, 1 normalne, 2 dwa razy mocniejsze. Zmiany widać od razu.",
+  "cfg_valheimskies_section_meteors_and_comets": "Meteory i komety",
+  "cfg_valheimskies_meteors_and_comets_meteors": "Meteory",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Gdy wł., meteory losowo przecinają nocne niebo. Większość jest słaba, kilka jest jasnych z odcieniem zieleni lub pomarańczu, a od czasu do czasu kilka pojawia się tuż po sobie. Chmury gry przesuwają się przed nimi, a w deszczu, mgle i burzy ich nie ma. Zmiany widać od razu.",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Częstość meteorów",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Ile mniej więcej meteorów spada na minutę na całym niebie: 0 żaden, 2 jeden od czasu do czasu, 30 prawdziwy deszcz meteorów.",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Jasność meteorów",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness_desc": "Jak jasne są meteory: 0 niewidoczne, 1 normalne, 2 dwa razy jaśniejsze.",
+  "cfg_valheimskies_meteors_and_comets_comets": "Komety",
+  "cfg_valheimskies_meteors_and_comets_comets_desc": "Gdy wł., w niektóre noce na niebie wisi kometa z długim warkoczem i powoli się przesuwa. Pojawia się stopniowo o zmierzchu i znika o świcie, a także w deszczu, mgle i burzy. Zmiany widać po kilku sekundach.",
+  "cfg_valheimskies_meteors_and_comets_comet_chance": "Szansa na kometę",
+  "cfg_valheimskies_meteors_and_comets_comet_chance_desc": "Szansa na kometę każdej nocy, w procentach: 0 nigdy, 100 każdej nocy. Gracze w tym samym świecie z tą samą liczbą widzą tę samą kometę w te same noce.",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness": "Jasność komety",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness_desc": "Jak jasna jest kometa: 0 niewidoczna, 1 normalna, 2 dwa razy jaśniejsza."
 }

@@ -70,5 +70,18 @@
   "cfg_valheimskies_rainbow_rainbows": "Gökkuşakları",
   "cfg_valheimskies_rainbow_rainbows_desc": "Açıksa yağmurdan sonra bir gökkuşağı çıkabilir: bir süre yağmur yağıp durduğunda, güneş yeterince alçaktaysa (gündüz, ufkun hemen üstünden 40 dereceye kadar) güneşin karşısında bir gökkuşağı görünür; güneşin oraya gelmesi için birkaç dakikaya kadar beklenir. Yavaşça belirir, yaklaşık üç dakika kalır ve söner; yağmur geri gelirse daha erken. Değişiklikler hemen görünür.",
   "cfg_valheimskies_rainbow_rainbow_brightness": "Gökkuşağı parlaklığı",
-  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Gökkuşağı renklerinin ne kadar güçlü olduğu: 0 görünmez, 1 normal, 2 iki kat güçlü. Değişiklikler hemen görünür."
+  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Gökkuşağı renklerinin ne kadar güçlü olduğu: 0 görünmez, 1 normal, 2 iki kat güçlü. Değişiklikler hemen görünür.",
+  "cfg_valheimskies_section_meteors_and_comets": "Meteorlar ve kuyruklu yıldızlar",
+  "cfg_valheimskies_meteors_and_comets_meteors": "Meteorlar",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Açıksa gece göğünde rastgele meteorlar kayar. Çoğu sönüktür, birkaçı hafif yeşil ya da turuncu tonla parlaktır, ara sıra da birkaçı art arda gelir. Oyunun bulutları önlerinden geçer; yağmurda, siste ve fırtınada görünmezler. Değişiklikler hemen görünür.",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Meteor sıklığı",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Bütün gökyüzünde dakikada yaklaşık kaç meteor düştüğü: 0 hiç, 2 ara sıra bir tane, 30 tam bir meteor yağmuru.",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Meteor parlaklığı",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness_desc": "Meteorların ne kadar parlak olduğu: 0 görünmez, 1 normal, 2 iki kat parlak.",
+  "cfg_valheimskies_meteors_and_comets_comets": "Kuyruklu yıldızlar",
+  "cfg_valheimskies_meteors_and_comets_comets_desc": "Açıksa bazı geceler gökyüzünde uzun kuyruklu bir yıldız asılı kalır ve yavaşça ilerler. Alacakaranlıkta yavaşça belirir, şafakta söner; yağmurda, siste ve fırtınada da kaybolur. Değişiklikler birkaç saniye içinde görünür.",
+  "cfg_valheimskies_meteors_and_comets_comet_chance": "Kuyruklu yıldız olasılığı",
+  "cfg_valheimskies_meteors_and_comets_comet_chance_desc": "Her gece kuyruklu yıldız çıkma olasılığı, yüzde olarak: 0 hiçbir zaman, 100 her gece. Aynı dünyada bu sayısı aynı olan oyuncular aynı gecelerde aynı kuyruklu yıldızı görür.",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness": "Kuyruklu yıldız parlaklığı",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness_desc": "Kuyruklu yıldızın ne kadar parlak olduğu: 0 görünmez, 1 normal, 2 iki kat parlak."
 }

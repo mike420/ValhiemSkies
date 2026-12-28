@@ -61,17 +61,7 @@ internal static class PhysicalSky
             return;
         }
 
-        // Clear weather 1, rain, mist, storms and dark places 0 (from the game's own values for the weather)
-        EnvSetup current = env.GetCurrentEnvironment();
-        float clear = 1f;
-        if (current != null)
-        {
-            clear = (1f - Mathf.Clamp01(current.m_rainCloudAlpha / 1.2f)) * (1f - Mathf.Clamp01((current.m_fogDensityDay - 0.008f) / 0.015f));
-            if (current.m_alwaysDark)
-            {
-                clear = 0f;
-            }
-        }
+        float clear = Clearness(env.GetCurrentEnvironment());
         weather = weather < 0f ? clear : Mathf.Lerp(weather, clear, 1f - Mathf.Exp(-Time.deltaTime / WeatherSeconds));
 
         Vector4 sun = Shader.GetGlobalVector(SkyboxSunDirId);
@@ -131,6 +121,23 @@ internal static class PhysicalSky
         }
     }
 
+    // How clear a weather is: clear weather 1, rain, mist, storms and dark places 0 (from the game's own values for it)
+    internal static float Clearness(EnvSetup current)
+    {
+        if (current == null)
+        {
+            return 1f;
+        }
+        return current.m_alwaysDark ? 0f : (1f - Mathf.Clamp01(current.m_rainCloudAlpha / 1.2f)) * (1f - Mathf.Clamp01((current.m_fogDensityDay - 0.008f) / 0.015f));
+    }
+
+    // A shader from the bundle (which can only be loaded once, so it is shared with the meteors and comets), or null
+    internal static Shader LoadShader(string file)
+    {
+        AssetBundle shaders = GetBundle();
+        return shaders != null ? shaders.LoadAsset<Shader>(Folder + file) : null;
+    }
+
     public static void Shutdown()
     {
         HideGameMoon(false);
@@ -179,6 +186,16 @@ internal static class PhysicalSky
         drawingSky = drawingMoon = false;
     }
 
+    private static AssetBundle GetBundle()
+    {
+        if (bundle == null)
+        {
+            string path = Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), BundleName);
+            bundle = File.Exists(path) ? AssetBundle.LoadFromFile(path) : null;
+        }
+        return bundle;
+    }
+
     private static bool Load()
     {
         if (skyMaterial != null)
@@ -190,10 +207,8 @@ internal static class PhysicalSky
             return false;
         }
         loadFailed = true;
-        string path = Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), BundleName);
-        bundle = File.Exists(path) ? AssetBundle.LoadFromFile(path) : null;
-        Shader sky = bundle != null ? bundle.LoadAsset<Shader>(Folder + "physicalsky.shader") : null;
-        Shader moon = bundle != null ? bundle.LoadAsset<Shader>(Folder + "moon.shader") : null;
+        Shader sky = LoadShader("physicalsky.shader");
+        Shader moon = LoadShader("moon.shader");
         Texture2D moonPicture = bundle != null ? bundle.LoadAsset<Texture2D>(Folder + "moon.png") : null;
         if (sky == null || moon == null || moonPicture == null)
         {

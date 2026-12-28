@@ -70,5 +70,18 @@
   "cfg_valheimskies_rainbow_rainbows": "Радуги",
   "cfg_valheimskies_rainbow_rainbows_desc": "Если вкл., после дождя может появиться радуга: когда дождь шёл какое-то время и закончился, напротив солнца появляется радуга, если солнце достаточно низко (от чуть выше горизонта до 40 градусов, днём); этого ждут до нескольких минут. Она плавно проявляется, держится около трёх минут и гаснет, раньше, если дождь вернётся. Изменения видны сразу.",
   "cfg_valheimskies_rainbow_rainbow_brightness": "Яркость радуги",
-  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Насколько ярки цвета радуги: 0 невидимы, 1 обычные, 2 вдвое ярче. Изменения видны сразу."
+  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Насколько ярки цвета радуги: 0 невидимы, 1 обычные, 2 вдвое ярче. Изменения видны сразу.",
+  "cfg_valheimskies_section_meteors_and_comets": "Метеоры и кометы",
+  "cfg_valheimskies_meteors_and_comets_meteors": "Метеоры",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Если вкл., по ночному небу случайно пролетают метеоры. Большинство тусклые, некоторые яркие с оттенком зелёного или оранжевого, а иногда несколько появляются почти сразу друг за другом. Облака игры проходят перед ними, а в дождь, туман и бурю их нет. Изменения видны сразу.",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Частота метеоров",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Сколько примерно метеоров падает в минуту по всему небу: 0 ни одного, 2 изредка один, 30 настоящий метеорный дождь.",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Яркость метеоров",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness_desc": "Яркость метеоров: 0 невидимы, 1 обычная, 2 вдвое ярче.",
+  "cfg_valheimskies_meteors_and_comets_comets": "Кометы",
+  "cfg_valheimskies_meteors_and_comets_comets_desc": "Если вкл., в некоторые ночи в небе висит комета с длинным хвостом и медленно смещается. Она плавно появляется в сумерках и гаснет на рассвете, а также в дождь, туман и бурю. Изменения видны через несколько секунд.",
+  "cfg_valheimskies_meteors_and_comets_comet_chance": "Вероятность кометы",
+  "cfg_valheimskies_meteors_and_comets_comet_chance_desc": "Вероятность кометы каждую ночь, в процентах: 0 никогда, 100 каждую ночь. Игроки в одном мире с одинаковым числом здесь видят одну и ту же комету в одни и те же ночи.",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness": "Яркость кометы",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness_desc": "Яркость кометы: 0 невидима, 1 обычная, 2 вдвое ярче."
 }

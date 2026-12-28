@@ -70,5 +70,18 @@
   "cfg_valheimskies_rainbow_rainbows": "Regenbögen",
   "cfg_valheimskies_rainbow_rainbows_desc": "Wenn an, kann nach dem Regen ein Regenbogen erscheinen: Hat es eine Weile geregnet und hört auf, zeigt sich gegenüber der Sonne ein Regenbogen, wenn die Sonne tief genug steht (von knapp über dem Horizont bis 40 Grad hoch, bei Tag); dafür wird bis zu einige Minuten gewartet. Er blendet ein, bleibt etwa drei Minuten und verblasst, früher, wenn der Regen zurückkommt. Änderungen sind sofort sichtbar.",
   "cfg_valheimskies_rainbow_rainbow_brightness": "Regenbogen-Helligkeit",
-  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Wie kräftig die Farben des Regenbogens sind: 0 unsichtbar, 1 normal, 2 doppelt so kräftig. Änderungen sind sofort sichtbar."
+  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Wie kräftig die Farben des Regenbogens sind: 0 unsichtbar, 1 normal, 2 doppelt so kräftig. Änderungen sind sofort sichtbar.",
+  "cfg_valheimskies_section_meteors_and_comets": "Meteore und Kometen",
+  "cfg_valheimskies_meteors_and_comets_meteors": "Meteore",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Wenn an, ziehen zufällig Meteore über den Nachthimmel. Die meisten sind schwach, einige hell mit einem Hauch Grün oder Orange, und ab und zu kommen mehrere kurz hintereinander. Die Wolken des Spiels ziehen vor ihnen vorbei, und bei Regen, Nebel und Sturm gibt es keine. Änderungen sind sofort sichtbar.",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Meteor-Häufigkeit",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Wie viele Meteore ungefähr pro Minute am ganzen Himmel fallen: 0 keine, 2 ab und zu einer, 30 ein ganzer Meteorschauer.",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Meteor-Helligkeit",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness_desc": "Wie hell die Meteore sind: 0 unsichtbar, 1 normal, 2 doppelt so hell.",
+  "cfg_valheimskies_meteors_and_comets_comets": "Kometen",
+  "cfg_valheimskies_meteors_and_comets_comets_desc": "Wenn an, steht in manchen Nächten ein Komet mit langem Schweif am Himmel und zieht langsam weiter. Er blendet in der Abenddämmerung ein und in der Morgendämmerung aus, ebenso bei Regen, Nebel und Sturm. Änderungen sind nach wenigen Sekunden sichtbar.",
+  "cfg_valheimskies_meteors_and_comets_comet_chance": "Kometen-Chance",
+  "cfg_valheimskies_meteors_and_comets_comet_chance_desc": "Die Chance auf einen Kometen pro Nacht, in Prozent: 0 nie, 100 jede Nacht. Spieler in derselben Welt mit derselben Zahl hier sehen in denselben Nächten denselben Kometen.",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness": "Kometen-Helligkeit",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness_desc": "Wie hell der Komet ist: 0 unsichtbar, 1 normal, 2 doppelt so hell."
 }

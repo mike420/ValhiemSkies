@@ -22,6 +22,9 @@ internal static class MainConfig
     public static ConfigEntry<float> moonSize, moonBrightness, moonGlow;
     public static ConfigEntry<bool> rainbows;
     public static ConfigEntry<float> rainbowBrightness;
+    public static ConfigEntry<bool> meteors, comets;
+    public static ConfigEntry<float> meteorFrequency, meteorBrightness, cometBrightness;
+    public static ConfigEntry<int> cometChance;
 
     public static void Init(ConfigFile config)
     {
@@ -44,6 +47,14 @@ internal static class MainConfig
         rainbows = config.BindConfigInOrder("Rainbow", "Rainbows", defaultValue: false, "If On, a rainbow can come out after the rain: once it has rained for a while and stops, a rainbow shows opposite the sun if the sun is low enough (from just above the horizon to 40 degrees up, by day), waiting up to a few minutes for the sun to get there. It fades in, stays about three minutes and fades away, sooner if the rain comes back. Changes show straight away.", synced: false, sectionOrder: true, settingOrder: true);
 
         rainbowBrightness = config.BindConfigInOrder("Rainbow", "Rainbow Brightness", defaultValue: 1f, "How strong the rainbow's colours are: 0 invisible, 1 normal, 2 twice as strong. Changes show straight away.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 2f));
+
+        const string MeteorSection = "Meteors and Comets";
+        meteors = config.BindConfigInOrder(MeteorSection, "Meteors", defaultValue: false, "If On, meteors streak across the night sky at random. Most are faint, a few are bright with a hint of green or orange, and now and then several come close together. The game's clouds pass in front of them, and there are none in rain, mist and storms. Changes show straight away.", synced: false, sectionOrder: true, settingOrder: true);
+        meteorFrequency = config.BindConfigInOrder(MeteorSection, "Meteor Frequency", defaultValue: 2f, "About how many meteors fall each minute, over the whole sky: 0 none, 2 one now and then, 30 a full meteor shower.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 30f));
+        meteorBrightness = config.BindConfigInOrder(MeteorSection, "Meteor Brightness", defaultValue: 1f, "How bright the meteors are: 0 invisible, 1 normal, 2 twice as bright.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 2f));
+        comets = config.BindConfigInOrder(MeteorSection, "Comets", defaultValue: false, "If On, on some nights a comet with a long tail hangs in the sky, drifting slowly. It fades in at dusk and out at dawn, and in rain, mist and storms. Changes show within a few seconds.", synced: false, sectionOrder: true, settingOrder: true);
+        cometChance = config.BindConfigInOrder(MeteorSection, "Comet Chance", defaultValue: 15, "The chance of a comet each night, in percent: 0 never, 100 every night. Players in the same world with the same number here see the same comet on the same nights.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<int>(0, 100));
+        cometBrightness = config.BindConfigInOrder(MeteorSection, "Comet Brightness", defaultValue: 1f, "How bright the comet is: 0 invisible, 1 normal, 2 twice as bright.", synced: false, sectionOrder: true, settingOrder: true, acceptableValues: new AcceptableValueRange<float>(0f, 2f));
 
         CarryOverOldSections(config);
 

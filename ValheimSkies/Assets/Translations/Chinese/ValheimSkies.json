@@ -70,5 +70,18 @@
   "cfg_valheimskies_rainbow_rainbows": "彩虹",
   "cfg_valheimskies_rainbow_rainbows_desc": "开启时，雨后可能出现彩虹：下了一阵雨停下后，如果太阳够低（白天，从刚高于地平线到 40 度），太阳对面就会出现彩虹，最多会等待几分钟让太阳到达该位置。彩虹逐渐出现，停留约三分钟后消失，若再次下雨则会提前消失。更改会立即显示。",
   "cfg_valheimskies_rainbow_rainbow_brightness": "彩虹亮度",
-  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "彩虹颜色的强度：0 不可见，1 正常，2 两倍强度。更改会立即显示。"
+  "cfg_valheimskies_rainbow_rainbow_brightness_desc": "彩虹颜色的强度：0 不可见，1 正常，2 两倍强度。更改会立即显示。",
+  "cfg_valheimskies_section_meteors_and_comets": "流星与彗星",
+  "cfg_valheimskies_meteors_and_comets_meteors": "流星",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "开启时，流星会随机划过夜空。大多数较暗，少数明亮并略带绿色或橙色，偶尔会有几颗接连出现。游戏的云会从它们前面飘过，下雨、起雾和暴风雨时不会出现。更改会立即显示。",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency": "流星频率",
+  "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "整个天空每分钟大约出现多少颗流星：0 没有，2 偶尔一颗，30 为一场流星雨。",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness": "流星亮度",
+  "cfg_valheimskies_meteors_and_comets_meteor_brightness_desc": "流星的亮度：0 不可见，1 正常，2 为两倍亮度。",
+  "cfg_valheimskies_meteors_and_comets_comets": "彗星",
+  "cfg_valheimskies_meteors_and_comets_comets_desc": "开启时，某些夜晚会有一颗拖着长尾的彗星悬在空中，缓慢移动。它在黄昏时逐渐出现，黎明时逐渐消失，下雨、起雾和暴风雨时也会隐去。更改会在几秒内显示。",
+  "cfg_valheimskies_meteors_and_comets_comet_chance": "彗星几率",
+  "cfg_valheimskies_meteors_and_comets_comet_chance_desc": "每晚出现彗星的几率（百分比）：0 从不，100 每晚。同一世界中此数值相同的玩家会在相同的夜晚看到同一颗彗星。",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness": "彗星亮度",
+  "cfg_valheimskies_meteors_and_comets_comet_brightness_desc": "彗星的亮度：0 不可见，1 正常，2 为两倍亮度。"
 }

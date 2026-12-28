@@ -1,4 +1,4 @@
-![](https://imgup.uk/i/RlDzGrHb.png)
+![](https://i.ibb.co/Kpjt8hNw/magicmikemods.png)
 
 # 🌌 HD Valheim Skies
 
@@ -36,6 +36,8 @@ Thank you for your support, and happy gaming! ⚔️  ...... (A Paypal account i
   * **Hide Yggdrasil** option to hide the big tree that grows up into the sky.
   * **Moon**: a detailed moon in place of the game's plain white one, with size, brightness and glow settings.
   * **Rainbows**: a rainbow can come out opposite the sun after the rain, with a brightness setting.
+  * **Meteors**: streaks cross the night sky at random, from a rare one up to a full shower, with frequency and brightness settings.
+  * **Comets**: on some nights a comet with a long tail hangs in the sky from dusk to dawn. Everyone with the mod and the same Comet Chance sees the same one.
   * **Physical Sky**: a simple atmosphere for the daytime sky, deep blue overhead and paler toward the horizon, with a glow around the sun and sunset colours along the horizon. Its colours can be changed with sliders. It fades out at night, so your chosen sky shows, and in bad weather.
   * Only the sky you are using is kept in memory.
   * Client side: you do not need the server to have it, and it does not change gameplay.
@@ -84,6 +86,12 @@ Press **F7** in game to open the settings panel, or edit `BepInEx/config/MagicMi
 | Moon Glow | 0.3 | How much soft glow surrounds the moon (0 to 1). |
 | Rainbows | Off | A rainbow can come out after the rain, opposite the sun, when the sun is low enough (by day, up to 40 degrees up). It stays about three minutes. |
 | Rainbow Brightness | 1 | How strong the rainbow's colours are (0 to 2). |
+| Meteors | Off | Meteors streak across the night sky at random. Not in rain, mist and storms. |
+| Meteor Frequency | 2 | About how many meteors fall a minute (0 to 30, a full shower). |
+| Meteor Brightness | 1 | How bright the meteors are (0 to 2). |
+| Comets | Off | On some nights a comet hangs in the sky from dusk to dawn. |
+| Comet Chance | 15 | The chance of a comet each night, in percent. At 100 there is one every night. Players with the same number see the same comets. |
+| Comet Brightness | 1 | How bright the comet is (0 to 2). |
 
 <br>
 
@@ -107,24 +115,46 @@ For Nexus downloads you will need to install manually.
 <br>
 
 
-## 💥 Plugins Created by Magic Mike:
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/AuroraBorealis">Aurora Borealis</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/BetterBuildMenu">Better Build Menu</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/BetterEquipSlots">Better Equip Slots</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/CorewoodAdditions">Corewood Additions</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/CoreWoodExtras">Corewood Extras</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/CorewoodFortified">Corewood Fortified</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/ChestPreview">Chest Preview</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/DestroyIt">Destroy It</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/ExtraInventorySlots">Extra Inventory Slots</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/FalconHunter">Falcon Hunter</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe">My Dirty Hoe</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/PickThatUp">Pick That Up</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/ValheimSkies">Valheim Skies</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/VanityWardrobe">Vanity Wardrobe</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/VillagePlebs">Village Plebs</a>
-  * <a href="https://valheim.hexium.gg/mods/MagicMike/YabbaDabbaDoo">YabbaDabbaDoo</a>
+## 💥 Mods Created by Magic Mike:
+
+<table>
+<tbody>
+  <tr>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/AuroraBorealis"><img src="https://i.ibb.co/BHyB6rmd/Aurora-Borealis.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/BetterBuildMenu"><img src="https://i.ibb.co/wrK5b79f/better-build-menu.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/BetterEquipSlots"><img src="https://i.ibb.co/qY4gnPLt/bes.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/ChestPreview"><img src="https://i.ibb.co/tMx9wHw3/chest-preview.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/ChristmasCheer"><img src="https://i.ibb.co/Kxnccgkk/Christmas-Cheer.png" width="150" height="150"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/CorewoodAdditions"><img src="https://i.ibb.co/tPzPjK0Z/cwa.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/CoreWoodExtras"><img src="https://i.ibb.co/mFgjVbTB/corewood-extras.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/CorewoodFortified"><img src="https://i.ibb.co/tpRJVS1Z/corewood-fortified.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/CraftyCrafter"><img src="https://i.ibb.co/cHMDXGy/crafty-crafter.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/DestroyIt"><img src="https://i.ibb.co/tw2Frtc4/Destroy-It.png" width="150" height="150"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/ExtraInventorySlots"><img src="https://i.ibb.co/HfX606jM/eis.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/FalconHunter"><img src="https://i.ibb.co/yFhQTRzj/Falcon-Hunter.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/LazyGit"><img src="https://i.ibb.co/RTFsdKMt/lazy-git.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe"><img src="https://i.ibb.co/mCcQ7k0f/my-dirty-hoe.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/PickThatUp"><img src="https://i.ibb.co/sdqnNV9q/pickthatup.png" width="150" height="150"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/ValheimSkies"><img src="https://i.ibb.co/TB8Gj6s4/Valheim-Skies.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/VanityWardrobe"><img src="https://i.ibb.co/xtgd6T6X/Vanity-Wardrobe.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/VillagePlebs"><img src="https://i.ibb.co/FkkY6R8r/village-plebs.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/WeedheimReloaded"><img src="https://i.ibb.co/v4Zn4vXj/Weedheim-2-0.png" width="150" height="150"></a></td>
+    <td align="center"><a href="https://valheim.hexium.gg/mods/MagicMike/YabbaDabbaDoo"><img src="https://i.ibb.co/QvyzR7M0/yabba-doo.png" width="150" height="150"></a></td>
+  </tr>
+</tbody>
+</table>
 
 <br>
+<br>
 
-## 💬 Comments/Suggestions/Help: <a href="https://discord.gg/mnr36G6J4x">Discord</a>.
+  
+## 💬 Comments/Suggestions/Help: <a href="https://discord.gg/mnr36G6J4x">![](https://i.ibb.co/b524Sq2d/Discord-Button.png)</a>
+
+<br>
+<br>
