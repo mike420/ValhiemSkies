@@ -73,7 +73,7 @@
   "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Lo intensos que son los colores del arcoíris: 0 invisible, 1 normal, 2 el doble de intensos. Los cambios se ven al instante.",
   "cfg_valheimskies_section_meteors_and_comets": "Meteoros y cometas",
   "cfg_valheimskies_meteors_and_comets_meteors": "Meteoros",
-  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Si está activado, los meteoros cruzan el cielo nocturno al azar. La mayoría son tenues, algunos son brillantes con un toque verde o naranja, y de vez en cuando llegan varios casi seguidos. Las nubes del juego pasan por delante, y no hay ninguno con lluvia, niebla o tormenta. Los cambios se ven al instante.",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Si está activado, los meteoros cruzan el cielo nocturno al azar. La mayoría son tenues, algunos son brillantes y resplandecen en verde o naranja, y de vez en cuando llegan varios casi seguidos. Las nubes del juego pasan por delante, y no hay ninguno con lluvia, niebla o tormenta. Los cambios se ven al instante.",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Frecuencia de meteoros",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Cuántos meteoros caen por minuto, más o menos, en todo el cielo: 0 ninguno, 2 uno de vez en cuando, 30 una lluvia de meteoros completa.",
   "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Brillo de los meteoros",

@@ -73,7 +73,7 @@
   "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Wie kräftig die Farben des Regenbogens sind: 0 unsichtbar, 1 normal, 2 doppelt so kräftig. Änderungen sind sofort sichtbar.",
   "cfg_valheimskies_section_meteors_and_comets": "Meteore und Kometen",
   "cfg_valheimskies_meteors_and_comets_meteors": "Meteore",
-  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Wenn an, ziehen zufällig Meteore über den Nachthimmel. Die meisten sind schwach, einige hell mit einem Hauch Grün oder Orange, und ab und zu kommen mehrere kurz hintereinander. Die Wolken des Spiels ziehen vor ihnen vorbei, und bei Regen, Nebel und Sturm gibt es keine. Änderungen sind sofort sichtbar.",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Wenn an, ziehen zufällig Meteore über den Nachthimmel. Die meisten sind schwach, einige hell und leuchten grün oder orange, und ab und zu kommen mehrere kurz hintereinander. Die Wolken des Spiels ziehen vor ihnen vorbei, und bei Regen, Nebel und Sturm gibt es keine. Änderungen sind sofort sichtbar.",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Meteor-Häufigkeit",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Wie viele Meteore ungefähr pro Minute am ganzen Himmel fallen: 0 keine, 2 ab und zu einer, 30 ein ganzer Meteorschauer.",
   "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Meteor-Helligkeit",

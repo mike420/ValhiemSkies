@@ -73,7 +73,7 @@
   "cfg_valheimskies_rainbow_rainbow_brightness_desc": "How strong the rainbow's colours are: 0 invisible, 1 normal, 2 twice as strong. Changes show straight away.",
   "cfg_valheimskies_section_meteors_and_comets": "Meteors and Comets",
   "cfg_valheimskies_meteors_and_comets_meteors": "Meteors",
-  "cfg_valheimskies_meteors_and_comets_meteors_desc": "If On, meteors streak across the night sky at random. Most are faint, a few are bright with a hint of green or orange, and now and then several come close together. The game's clouds pass in front of them, and there are none in rain, mist and storms. Changes show straight away.",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "If On, meteors streak across the night sky at random. Most are faint, a few are bright and glow green or orange, and now and then several come close together. The game's clouds pass in front of them, and there are none in rain, mist and storms. Changes show straight away.",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Meteor Frequency",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "About how many meteors fall each minute, over the whole sky: 0 none, 2 one now and then, 30 a full meteor shower.",
   "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Meteor Brightness",

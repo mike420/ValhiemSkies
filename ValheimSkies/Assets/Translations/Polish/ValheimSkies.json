@@ -73,7 +73,7 @@
   "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Jak mocne są kolory tęczy: 0 niewidoczne, 1 normalne, 2 dwa razy mocniejsze. Zmiany widać od razu.",
   "cfg_valheimskies_section_meteors_and_comets": "Meteory i komety",
   "cfg_valheimskies_meteors_and_comets_meteors": "Meteory",
-  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Gdy wł., meteory losowo przecinają nocne niebo. Większość jest słaba, kilka jest jasnych z odcieniem zieleni lub pomarańczu, a od czasu do czasu kilka pojawia się tuż po sobie. Chmury gry przesuwają się przed nimi, a w deszczu, mgle i burzy ich nie ma. Zmiany widać od razu.",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Gdy wł., meteory losowo przecinają nocne niebo. Większość jest słaba, kilka jest jasnych i świeci na zielono lub pomarańczowo, a od czasu do czasu kilka pojawia się tuż po sobie. Chmury gry przesuwają się przed nimi, a w deszczu, mgle i burzy ich nie ma. Zmiany widać od razu.",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Częstość meteorów",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Ile mniej więcej meteorów spada na minutę na całym niebie: 0 żaden, 2 jeden od czasu do czasu, 30 prawdziwy deszcz meteorów.",
   "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Jasność meteorów",

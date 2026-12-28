@@ -73,7 +73,7 @@
   "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Gökkuşağı renklerinin ne kadar güçlü olduğu: 0 görünmez, 1 normal, 2 iki kat güçlü. Değişiklikler hemen görünür.",
   "cfg_valheimskies_section_meteors_and_comets": "Meteorlar ve kuyruklu yıldızlar",
   "cfg_valheimskies_meteors_and_comets_meteors": "Meteorlar",
-  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Açıksa gece göğünde rastgele meteorlar kayar. Çoğu sönüktür, birkaçı hafif yeşil ya da turuncu tonla parlaktır, ara sıra da birkaçı art arda gelir. Oyunun bulutları önlerinden geçer; yağmurda, siste ve fırtınada görünmezler. Değişiklikler hemen görünür.",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Açıksa gece göğünde rastgele meteorlar kayar. Çoğu sönüktür, birkaçı parlaktır ve yeşil ya da turuncu ışıldar, ara sıra da birkaçı art arda gelir. Oyunun bulutları önlerinden geçer; yağmurda, siste ve fırtınada görünmezler. Değişiklikler hemen görünür.",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Meteor sıklığı",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Bütün gökyüzünde dakikada yaklaşık kaç meteor düştüğü: 0 hiç, 2 ara sıra bir tane, 30 tam bir meteor yağmuru.",
   "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Meteor parlaklığı",

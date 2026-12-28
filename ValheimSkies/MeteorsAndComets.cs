@@ -239,7 +239,7 @@ internal static class MeteorsAndComets
                 m.tail = Random.Range(14f, 22f) * Mathf.Deg2Rad;
                 m.width = Random.Range(0.011f, 0.016f);
                 m.brightness = Random.Range(1.3f, 1.9f);
-                m.colour = Random.value < 0.5f ? new Color(0.62f, 1f, 0.72f) : new Color(1f, 0.76f, 0.5f);
+                m.colour = Random.value < 0.5f ? new Color(0.15f, 1f, 0.3f) : new Color(1f, 0.3f, 0.02f);
             }
             else
             {

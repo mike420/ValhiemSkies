@@ -73,7 +73,7 @@
   "cfg_valheimskies_rainbow_rainbow_brightness_desc": "彩虹颜色的强度：0 不可见，1 正常，2 两倍强度。更改会立即显示。",
   "cfg_valheimskies_section_meteors_and_comets": "流星与彗星",
   "cfg_valheimskies_meteors_and_comets_meteors": "流星",
-  "cfg_valheimskies_meteors_and_comets_meteors_desc": "开启时，流星会随机划过夜空。大多数较暗，少数明亮并略带绿色或橙色，偶尔会有几颗接连出现。游戏的云会从它们前面飘过，下雨、起雾和暴风雨时不会出现。更改会立即显示。",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "开启时，流星会随机划过夜空。大多数较暗，少数明亮并发出绿色或橙色的光，偶尔会有几颗接连出现。游戏的云会从它们前面飘过，下雨、起雾和暴风雨时不会出现。更改会立即显示。",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency": "流星频率",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "整个天空每分钟大约出现多少颗流星：0 没有，2 偶尔一颗，30 为一场流星雨。",
   "cfg_valheimskies_meteors_and_comets_meteor_brightness": "流星亮度",

@@ -10,7 +10,7 @@
     <td>1.1.0</td>
     <td>
     <ul>
-      <li>New <b>Meteors</b> (On by default): streaks cross the night sky at random, most of them faint, a few bright with a hint of green or orange, and now and then several close together. Meteor Frequency and Meteor Brightness settings.</li>
+      <li>New <b>Meteors</b> (On by default): streaks cross the night sky at random, most of them faint, a few bright and glowing green or orange, and now and then several close together. Meteor Frequency and Meteor Brightness settings.</li>
       <li>New <b>Comets</b> (On by default): on some nights a comet with a long tail hangs in the sky from dusk to dawn, drifting slowly. Everyone with the same Comet Chance sees the same one. Comet Chance and Comet Brightness settings.</li>
       <li>Fixed the Moon and Physical Sky trailing slightly behind when turning the camera.</li>
       <li>The Moon, Physical Sky and Rainbows take less work to draw.</li>

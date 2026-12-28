@@ -73,7 +73,7 @@
   "cfg_valheimskies_rainbow_rainbow_brightness_desc": "Насколько ярки цвета радуги: 0 невидимы, 1 обычные, 2 вдвое ярче. Изменения видны сразу.",
   "cfg_valheimskies_section_meteors_and_comets": "Метеоры и кометы",
   "cfg_valheimskies_meteors_and_comets_meteors": "Метеоры",
-  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Если вкл., по ночному небу случайно пролетают метеоры. Большинство тусклые, некоторые яркие с оттенком зелёного или оранжевого, а иногда несколько появляются почти сразу друг за другом. Облака игры проходят перед ними, а в дождь, туман и бурю их нет. Изменения видны сразу.",
+  "cfg_valheimskies_meteors_and_comets_meteors_desc": "Если вкл., по ночному небу случайно пролетают метеоры. Большинство тусклые, некоторые яркие и светятся зелёным или оранжевым, а иногда несколько появляются почти сразу друг за другом. Облака игры проходят перед ними, а в дождь, туман и бурю их нет. Изменения видны сразу.",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency": "Частота метеоров",
   "cfg_valheimskies_meteors_and_comets_meteor_frequency_desc": "Сколько примерно метеоров падает в минуту по всему небу: 0 ни одного, 2 изредка один, 30 настоящий метеорный дождь.",
   "cfg_valheimskies_meteors_and_comets_meteor_brightness": "Яркость метеоров",
